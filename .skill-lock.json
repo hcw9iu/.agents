@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "skills": {
+    "linear": {
+      "source": "openclaw/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/openclaw/skills.git",
+      "skillPath": "skills/matrixy/linear-skill/SKILL.md",
+      "skillFolderHash": "7a811ac28809678337dc13d7bd79cd1bac7de766",
+      "installedAt": "2026-02-04T05:16:01.438Z",
+      "updatedAt": "2026-02-04T05:16:01.438Z"
+    }
+  },
+  "dismissed": {},
+  "lastSelectedAgents": [
+    "cursor",
+    "openclaw"
+  ]
+}
